@@ -9288,7 +9288,7 @@ const EMBED_FINAL_EXAM = [
 
 // ═══════════════════════════════════════════════════════════════════════════════
 // MICROSOFT 365 COPILOT TRACK
-// Copilot Chat, M365 Copilot, and Agentic Workflows for Engineering & Manufacturing
+// Copilot Chat, Microsoft Copilot (add-on), and Agentic Workflows for Engineering & Manufacturing
 // 14 lessons / 4 phases (Landscape, M365 Apps, RAG/Agents/Studio, Aerospace Realities)
 // ═══════════════════════════════════════════════════════════════════════════════
 //
@@ -9307,7 +9307,7 @@ const COPILOT_LESSONS = [
 
 {
   phase: "Phase 1", phaseColor: "#c84b11",
-  title: "Copilot Chat vs M365 Copilot vs Copilot Studio",
+  title: "Copilot Chat vs Microsoft Copilot Add-On vs Copilot Studio",
   subtitle: "Three products, one brand. What each actually is, what each costs, and when each is the right answer.",
   time: "30 min", type: "Foundations",
   video: { id: "uca0mKLHq3w", title: "Microsoft Copilot vs Copilot Chat vs M365 Copilot — What's the Difference?" },
@@ -9316,9 +9316,9 @@ const COPILOT_LESSONS = [
 
     { type: "h3", text: "The Three Products" },
     { type: "ul", items: [
-      "**Microsoft 365 Copilot Chat** — the free tier. Available at no extra cost to anyone with an eligible Microsoft 365 business, enterprise, frontline, government, or education plan (see Microsoft's current eligibility list) signed in with an Entra ID work or school account. Grounded in the web and any files the user explicitly uploads or pastes into the prompt. Does NOT have access to your organization's emails, files, Teams chats, or Microsoft Graph data. Enterprise Data Protection (EDP) is automatically applied. The green shield icon next to 'New chat' confirms it.",
+      "**Microsoft Copilot Chat** (formerly Microsoft 365 Copilot Chat) — the free tier. Available at no extra cost to anyone with an eligible Microsoft 365 business, enterprise, frontline, government, or education plan (see Microsoft's current eligibility list) signed in with an Entra ID work or school account. Grounded in the web and any files the user explicitly uploads or pastes into the prompt. Does NOT have access to your organization's emails, files, Teams chats, or Microsoft Graph data. Enterprise Data Protection (EDP) is automatically applied. The green shield icon next to 'New chat' confirms it.",
       "**Microsoft Copilot** (formerly called Microsoft 365 Copilot) — the paid add-on license; not to be confused with the Microsoft Copilot app, which is free to use without the add-on. $30/user/month for enterprise, $21/user/month for SMB (under 300 employees) as of December 2025. Adds: grounding in your tenant's Microsoft Graph data (emails, chats, files, meetings); deep integration into Word, Excel, PowerPoint, Outlook, Teams; access to pre-built premium agents like Researcher and Analyst; the ability to build custom agents in Agent Builder and Copilot Studio with organizational data grounding.",
-      "**Microsoft Copilot Studio** — the agent-building platform. Used to create custom agents that can be deployed back to either Copilot Chat users (via Copilot Credits / metered consumption) or M365 Copilot users. Standalone Studio subscription or pay-as-you-go billing. Not a consumer product — this is where IT, citizen developers, and process owners build agents."
+      "**Microsoft Copilot Studio** — the agent-building platform. Used to create custom agents that can be deployed back to either Copilot Chat users (via Copilot Credits / metered consumption) or Microsoft Copilot add-on users. Standalone Studio subscription or pay-as-you-go billing. Not a consumer product — this is where IT, citizen developers, and process owners build agents."
     ]},
 
     { type: "h3", text: "What Each Is Grounded In" },
@@ -9358,16 +9358,16 @@ const COPILOT_LESSONS = [
     ]},
 
     { type: "callout", style: "warning",
-      text: "**One naming trap.** Microsoft 365 Copilot Chat is NOT the same as plain 'Microsoft Copilot' (the consumer product at copilot.microsoft.com signed in with a personal Microsoft account). The consumer Copilot lacks Enterprise Data Protection and your data may be used for training. Always confirm you're signed in with your work or school Entra ID — look for the green shield." },
+      text: "**One naming trap.** Microsoft Copilot Chat at work is NOT the same as consumer Copilot (copilot.microsoft.com or the Microsoft Copilot app when signed in with a personal Microsoft account). The consumer Copilot lacks Enterprise Data Protection and your data may be used for training. Always confirm you're signed in with your work or school Entra ID — look for the green shield." },
   ],
   quizzes: [
     {
       question: "What's the SINGLE biggest functional difference between Copilot Chat (free) and Microsoft Copilot (paid add-on)?",
       options: [
         "Copilot Chat has lower response quality because it uses a smaller language model under the hood",
-        "M365 Copilot can automatically ground responses in your tenant's emails, files, Teams chats, and meetings via Microsoft Graph; Copilot Chat is grounded only in web + files the user explicitly uploads",
+        "The Microsoft Copilot add-on can automatically ground responses in your tenant's emails, files, Teams chats, and meetings via Microsoft Graph; Copilot Chat is grounded only in web + files the user explicitly uploads",
         "Only the add-on tier provides Enterprise Data Protection — Copilot Chat free shares prompts as training data",
-        "Copilot Chat is restricted to text-only outputs while M365 Copilot supports image and file generation"
+        "Copilot Chat is restricted to text-only outputs while the Microsoft Copilot add-on supports image and file generation"
       ],
       correct: 1,
       explanation: "The grounding boundary is the headline difference. Copilot Chat (free) sees the web and what you upload. Microsoft Copilot (paid add-on, $30/user/month) automatically sees your tenant's emails, files, chats, and meetings via Microsoft Graph. Both have EDP — that's why this is the canonical trap distractor."
@@ -9377,10 +9377,10 @@ const COPILOT_LESSONS = [
         "The premium version of Copilot Chat designed for power users with enhanced reasoning capabilities",
         "A standalone consumer chat product separate from the Microsoft 365 ecosystem entirely",
         "The mobile application version of Microsoft 365 Copilot for iOS and Android devices",
-        "A platform for building custom agents that can be deployed back to Copilot Chat or M365 Copilot users"
+        "A platform for building custom agents that can be deployed back to Copilot Chat or Microsoft Copilot add-on users"
       ],
       correct: 3,
-      explanation: "Copilot Studio is the agent-building platform — IT teams, citizen developers, and process owners use it to create custom agents (declarative or autonomous) that are then deployed back to Copilot Chat or M365 Copilot users. Different audience and pricing model from the Chat/Copilot products themselves." },
+      explanation: "Copilot Studio is the agent-building platform — IT teams, citizen developers, and process owners use it to create custom agents (declarative or autonomous) that are then deployed back to Copilot Chat or Microsoft Copilot add-on users. Different audience and pricing model from the Chat/Copilot products themselves." },
     { question: "An engineer with Copilot Chat free wants to ask 'what did the design review on Tuesday conclude about thermal margin?' What's the realistic answer?",
       options: [
         "Copilot Chat can answer that directly by querying Teams data through its standard search interface",
@@ -9491,7 +9491,7 @@ const COPILOT_LESSONS = [
       "**Eligible Microsoft 365 subscription**: a qualifying business, enterprise, frontline, government, or education plan. Check Microsoft's current eligibility list rather than relying on a fixed list of SKUs.",
       "**Entra ID work or school account** signed in (not a personal Microsoft account).",
       "**Multi-factor authentication** strongly recommended (and required for many enterprise tenants).",
-      "Once those are in place, Copilot Chat is available at no extra cost via the web at m365.cloud.microsoft, in the M365 Copilot app, in Teams, Outlook, and Microsoft Edge."
+      "Once those are in place, Copilot Chat is available at no extra cost via the web at m365.cloud.microsoft, in the Microsoft Copilot app, in Teams, Outlook, and Microsoft Edge."
     ]},
 
     { type: "h3", text: "Prerequisites for the Microsoft Copilot Add-On" },
@@ -9506,7 +9506,7 @@ const COPILOT_LESSONS = [
     ]},
 
     { type: "h3", text: "The Data Governance Prerequisites (the Important Ones)" },
-    { type: "p", text: "Most painful Copilot deployment failures are not licensing issues. They're data governance gaps. Microsoft strongly recommends these BEFORE turning on M365 Copilot:" },
+    { type: "p", text: "Most painful Copilot deployment failures are not licensing issues. They're data governance gaps. Microsoft strongly recommends these BEFORE turning on the Microsoft Copilot add-on:" },
     { type: "ul", items: [
       "**Sensitivity labels** (Microsoft Purview Information Protection) applied to documents containing confidential, restricted, or CUI content. Labels that apply encryption carry their access rules into Copilot: Copilot can use the content only for a user who has the needed usage rights (VIEW and EXTRACT). Copilot also offers to carry the label onto new content it creates from labeled files. Labels that only classify or mark content help with visual marking and DLP but don't block access by themselves.",
       "**SharePoint permission audit** — run the SharePoint Advanced Management permission state report. Identify oversharing (sites with 'Everyone except external users' or overly-broad groups) and remediate. This is the #1 source of post-Copilot 'wait, who can see this?' incidents.",
@@ -9947,7 +9947,7 @@ const COPILOT_LESSONS = [
   content: [
     { type: "p", text: "Retrieval-Augmented Generation (RAG) is the technical pattern behind every grounded AI tool. Microsoft Copilot (the paid add-on license, formerly called Microsoft 365 Copilot; not to be confused with the Microsoft Copilot app, which is free to use without the add-on) has industrial-scale RAG built in — the Semantic Index over your tenant — but most users don't realize they're using RAG or how to direct it. Knowing how grounding works in practice is the difference between Copilot giving generic answers and Copilot citing the exact document you needed." },
 
-    { type: "h3", text: "What Grounding Means in M365 Copilot" },
+    { type: "h3", text: "What Grounding Means in Microsoft Copilot" },
     { type: "p", text: "Three grounding sources:" },
     { type: "ul", items: [
       "**Work grounding** — your tenant data via Microsoft Graph + Semantic Index. Emails, files (SharePoint, OneDrive), Teams chats, meeting recordings/transcripts, calendar.",
@@ -10003,7 +10003,7 @@ const COPILOT_LESSONS = [
   ],
   quizzes: [
     {
-      question: "What's the Semantic Index in M365 Copilot?",
+      question: "What's the Semantic Index in Microsoft Copilot?",
       options: [
         "A licensing tier that determines how many concurrent searches a user can perform per minute",
         "The lexical-plus-vector index Microsoft builds over your tenant content (SharePoint, OneDrive, plus user-personalized) that enables Copilot's grounding retrieval",
@@ -10044,7 +10044,7 @@ const COPILOT_LESSONS = [
     { type: "p", text: "An 'agent' in Copilot terminology is a scoped, specialized version of Copilot configured for a specific task or domain. The line between 'a Copilot Chat session with a long context' and 'an agent' is sometimes fuzzy, but the value is clear: agents are reusable, shareable, and can be more specialized than a generic chat. This lesson covers the pre-built agents Microsoft ships and the simple custom agents anyone can build." },
 
     { type: "h3", text: "Pre-Built Premium Agents (Microsoft Copilot Add-On)" },
-    { type: "p", text: "Microsoft ships two flagship agents with M365 Copilot:" },
+    { type: "p", text: "Microsoft ships two flagship agents with the Microsoft Copilot add-on:" },
     { type: "ul", items: [
       "**Researcher** — multi-step research agent. Plans a research approach, searches the web AND your work content (tenant data), and pulls the results together into a report with citations you can check. Best for: regulatory research, competitive intelligence, market trend analysis with your internal strategy docs cross-referenced.",
       "**Analyst** — reasoning agent for data analysis. Optimized for working with structured data — Excel files, CSVs. Can write and execute Python code to analyze your data, generate visualizations, identify trends. Best for: parametric study analysis, supplier scorecards, test data summarization with statistical depth."
@@ -10060,9 +10060,9 @@ const COPILOT_LESSONS = [
     ]},
 
     { type: "h3", text: "Building Simple Custom Agents" },
-    { type: "p", text: "M365 Copilot includes **Agent Builder** — a no-code interface for creating simple declarative agents. Workflow:" },
+    { type: "p", text: "Microsoft Copilot includes **Agent Builder** — a no-code interface for creating simple declarative agents. Workflow:" },
     { type: "ol", items: [
-      "Open the Microsoft 365 Copilot app.",
+      "Open the Microsoft Copilot app.",
       "Go to Agents → Create new agent.",
       "Describe in plain language what you want the agent to do: 'A helpful assistant for the X-12 program team that knows our engineering procedures and answers questions about thermal design.'",
       "Add knowledge sources: SharePoint sites, OneDrive folders, specific files. Up to several million words of tenant content.",
@@ -10153,7 +10153,7 @@ const COPILOT_LESSONS = [
       "**Actions and tools** — agents can do things, not just answer. Send an email, create a SharePoint item, update a Dataverse record, call an external API, kick off a Power Automate flow.",
       "**Agent flows** — visual workflow designer for the action side. Triggered by events, scheduled, or called by the agent during a conversation.",
       "**Generative AI capabilities** — generative answers (auto-answer from knowledge sources without explicit topics), generative orchestration (LLM decides which topic/action to invoke).",
-      "**Multi-channel deployment** — publish the agent to Teams, M365 Copilot, custom websites, SharePoint, voice channels.",
+      "**Multi-channel deployment** — publish the agent to Teams, Microsoft Copilot, custom websites, SharePoint, voice channels.",
       "**Environment management and ALM** — dev/test/prod environments, version control, deployment pipelines through Power Platform admin center.",
       "**Agent evaluations** — test sets that automatically run against your agent to catch regressions when you tweak instructions or swap models."
     ]},
@@ -10165,7 +10165,7 @@ const COPILOT_LESSONS = [
       "**Topics** (optional) — structured conversation flows for specific scenarios.",
       "**Tools / Actions** — what the agent can DO (call APIs, run flows, fetch data).",
       "**Triggers** — for autonomous agents: what events activate them.",
-      "**Channels** — where the agent is published (Teams, M365 Copilot, custom site)."
+      "**Channels** — where the agent is published (Teams, Microsoft Copilot, custom site)."
     ]},
 
     { type: "h3", text: "Building an Agent: The Workflow" },
@@ -10177,7 +10177,7 @@ const COPILOT_LESSONS = [
       "Build out topics for structured flows (optional). Studio has a visual designer.",
       "Add tools: a Power Automate flow that sends emails, a connector to your supplier database.",
       "Test in the built-in test pane.",
-      "Publish to channels (Teams, M365 Copilot).",
+      "Publish to channels (Teams, Microsoft Copilot).",
       "Monitor usage via Studio analytics."
     ]},
 
@@ -10216,12 +10216,12 @@ const COPILOT_LESSONS = [
       "**Copilot Credits** are the billing unit — agent interactions consume credits at rates that vary by feature (generative answers, actions, tenant grounding, etc.).",
       "**Pre-purchase plans** offer Copilot Credit Commit Units with discounts.",
       "**Pay-as-you-go** for variable usage.",
-      "**Some agents are free** — declarative agents grounded only in public web content cost nothing. Agents grounded in SharePoint or Graph connectors consume Copilot Credits when used by people without a Microsoft 365 Copilot license (for example, Copilot Chat users). Use by licensed Microsoft 365 Copilot users inside Microsoft 365 Copilot is generally covered by their license. Billing rules change, so check Microsoft's current Copilot Studio billing page.",
+      "**Some agents are free** — declarative agents grounded only in public web content cost nothing. Agents grounded in SharePoint or Graph connectors consume Copilot Credits when used by people without a Microsoft Copilot add-on license (for example, Copilot Chat users). Use by licensed add-on users inside Microsoft Copilot is generally covered by their license. Billing rules change, so check Microsoft's current Copilot Studio billing page.",
       "**Pay-as-you-go setup changes over time** — for example, whether you need an Azure subscription; check Microsoft's current Copilot Studio billing setup before you plan around it."
     ]},
 
     { type: "callout", style: "key",
-      text: "**Copilot Chat (free) lets users:** consume agents that others have built and made available to Copilot Chat users (via Copilot Credits / metered billing arrangements). **The Microsoft Copilot add-on license (formerly called Microsoft 365 Copilot; not to be confused with the Microsoft Copilot app, which is free to use without the add-on) additionally unlocks:** full Studio agent authoring, deployment to M365 Copilot channels, and the integrated Agent Builder for simpler scenarios. **Copilot Studio licensing** is separate from M365 Copilot — agents can be deployed to either Copilot Chat or M365 Copilot users. Unlicensed (Copilot Chat) use of agents that reach tenant data consumes Copilot Credits; licensed M365 Copilot users' use inside Microsoft 365 Copilot is generally covered by their license." },
+      text: "**Copilot Chat (free) lets users:** consume agents that others have built and made available to Copilot Chat users (via Copilot Credits / metered billing arrangements). **The Microsoft Copilot add-on license (formerly called Microsoft 365 Copilot; not to be confused with the Microsoft Copilot app, which is free to use without the add-on) additionally unlocks:** full Studio agent authoring, deployment to the Microsoft Copilot channel, and the integrated Agent Builder for simpler scenarios. **Copilot Studio licensing** is separate from the Microsoft Copilot add-on — agents can be deployed to either Copilot Chat or Microsoft Copilot add-on users. Unlicensed (Copilot Chat) use of agents that reach tenant data consumes Copilot Credits; licensed add-on users' use inside Microsoft Copilot is generally covered by their license." },
   ],
   quizzes: [
     { question: "What's the main capability Copilot Studio adds over the in-Copilot Agent Builder?",
@@ -10246,11 +10246,11 @@ const COPILOT_LESSONS = [
       options: [
         "Free for the free Copilot Chat users — Microsoft absorbs the cost as a consumer feature",
         "Same as Microsoft Copilot add-on users — flat $30/month per user with unlimited agent usage",
-        "Metered via Copilot Credits — Copilot Chat users without an M365 Copilot license consume credits when they use agents that reach into SharePoint or Graph connector content",
+        "Metered via Copilot Credits — Copilot Chat users without a Microsoft Copilot add-on license consume credits when they use agents that reach into SharePoint or Graph connector content",
         "Free for the first 1000 messages per month, then a per-message rate kicks in for additional usage"
       ],
       correct: 2,
-      explanation: "For users without a Microsoft 365 Copilot license, such as Copilot Chat users, agents that use tenant data through SharePoint or Graph connectors are paid for from Copilot Credits (prepaid packs or pay-as-you-go). Licensed users' use of the same agent inside Microsoft 365 Copilot is generally covered by their license. Declarative web-only agents are free. Check the current Copilot Studio billing rules before budgeting." }
+      explanation: "For users without a Microsoft Copilot add-on license, such as Copilot Chat users, agents that use tenant data through SharePoint or Graph connectors are paid for from Copilot Credits (prepaid packs or pay-as-you-go). Licensed users' use of the same agent inside Microsoft Copilot is generally covered by their license. Declarative web-only agents are free. Check the current Copilot Studio billing rules before budgeting." }
   ]
 },
 
@@ -10278,8 +10278,8 @@ const COPILOT_LESSONS = [
       "**Pattern 3 — Autonomous trigger.** Agent monitors a SharedMailbox / Teams channel / scheduled time. When a triggering condition is met, agent reasons through the situation and executes a flow. Used carefully for high-volume, low-risk automation."
     ]},
 
-    { type: "h3", text: "Microsoft 365 Copilot Workflows Agent (Frontier Preview)" },
-    { type: "p", text: "Microsoft is previewing a Workflows Agent in Microsoft 365 Copilot that lets end users create their own simple automations conversationally. As of this writing it requires your tenant to be in Microsoft's Frontier early-access program and is not generally available, so check current availability and license requirements before planning around it. How it works:" },
+    { type: "h3", text: "Microsoft Copilot Workflows Agent (Frontier Preview)" },
+    { type: "p", text: "Microsoft is previewing a Workflows Agent in Microsoft Copilot that lets end users create their own simple automations conversationally. As of this writing it requires your tenant to be in Microsoft's Frontier early-access program and is not generally available, so check current availability and license requirements before planning around it. How it works:" },
     { type: "ul", items: [
       "User types: 'Every Monday at 9am, summarize my upcoming week's calendar and post it to my Teams channel.'",
       "Workflows Agent builds the flow: trigger on schedule → fetch calendar → AI summarization → post to Teams.",
@@ -10401,12 +10401,12 @@ const COPILOT_LESSONS = [
       ]
     },
 
-    { type: "h3", text: "M365 Copilot Availability by Environment" },
+    { type: "h3", text: "Microsoft Copilot Add-On Availability by Environment" },
     { type: "ul", items: [
       "**Commercial M365**: Microsoft Copilot (the paid add-on license, formerly called Microsoft 365 Copilot; not to be confused with the Microsoft Copilot app, which is free to use without the add-on) generally available since November 2023.",
-      "**GCC**: M365 Copilot generally available since December 2024.",
-      "**GCC High**: M365 Copilot generally available since December 2025. Wave 2 features (Notebooks, Pages, Copilot Search) rolling out in H1 2026.",
-      "**DoD**: M365 Copilot available with appropriate controls."
+      "**GCC**: Microsoft Copilot add-on generally available since December 2024.",
+      "**GCC High**: Microsoft Copilot add-on generally available since December 2025. Wave 2 features (Notebooks, Pages, Copilot Search) rolling out in H1 2026.",
+      "**DoD**: Microsoft Copilot add-on available with appropriate controls."
     ]},
 
     { type: "h3", text: "The Critical Rules for Aerospace Engineers" },
@@ -10486,7 +10486,7 @@ const COPILOT_LESSONS = [
       ],
       correct: 2,
       explanation: "CUI Basic and CUI Specified are two flavors of CUI. Specified requires heightened protection per the specific CUI category's safeguarding rules — and often includes ITAR/EAR controlled data when those flow through federal contracts. GCC High is required for CUI Specified in M365. The first distractor is implausible but the others sound like reasonable but wrong interpretations." },
-    { question: "What's the web grounding default in M365 Copilot in GCC High, and why?",
+    { question: "What's the web grounding default in Microsoft Copilot in GCC High, and why?",
       options: [
         "Always ON to maintain feature parity with commercial Copilot deployments",
         "Web grounding is not available in GCC High at all — the feature was removed from the GCC High build",
@@ -10508,7 +10508,7 @@ const COPILOT_LESSONS = [
     { type: "p", text: "Lesson 12 covered export controls. This lesson covers the broader question: when is it safe to ask Copilot about company-confidential, supplier-proprietary, or customer-furnished information? The answer depends on Enterprise Data Protection (which is automatic and contractual), tenant boundaries (which are technical), and your specific contractual obligations (which are case-by-case)." },
 
     { type: "h3", text: "Enterprise Data Protection (EDP) Recap" },
-    { type: "p", text: "EDP applies to M365 Copilot and M365 Copilot Chat. Five protections:" },
+    { type: "p", text: "EDP applies to Microsoft Copilot and Microsoft Copilot Chat. Five protections:" },
     { type: "ul", items: [
       "**Data is secured** — encryption at rest and in transit, physical data center security, tenant data isolation.",
       "**Data is private** — Microsoft doesn't use your data except as you instruct. Tenant boundary isolation.",
@@ -10612,7 +10612,7 @@ const COPILOT_LESSONS = [
 {
   phase: "Phase 4", phaseColor: "#b8860b",
   title: "Capstone — A Copilot-Enabled Engineering Workflow End-to-End",
-  subtitle: "Pick a real recurring task. Architect across Copilot Chat, M365 Copilot, Studio. Write the management pitch.",
+  subtitle: "Pick a real recurring task. Architect across Copilot Chat, the Microsoft Copilot add-on, Studio. Write the management pitch.",
   time: "60 min", type: "Capstone",
   video: { id: "4vkPv9lX64k", title: "Claude + GPT — Multi-model intelligence in Copilot: cross-product workflows with Cowork (Microsoft Mechanics)" },
   content: [
@@ -10645,7 +10645,7 @@ const COPILOT_LESSONS = [
         ["Detailed impact analysis", "Microsoft Copilot add-on as engineer assistant — draft sections, cross-reference standards, summarize related test data", "Microsoft Copilot add-on"],
         ["Cross-disciplinary review collection", "Studio agent — auto-generates customized requests to specific engineers, tracks responses", "Studio + Power Automate"],
         ["ECB prep package assembly", "Word→PowerPoint via the Microsoft Copilot add-on; aggregate impact analyses, recommendation, risk", "Microsoft Copilot add-on"],
-        ["Status communications", "Scheduled Power Automate flow sending templated status update emails (or the Workflows Agent, if your tenant has the Frontier preview)", "Power Automate (standard connectors in most M365 plans); Workflows Agent needs M365 Copilot + Frontier opt-in"],
+        ["Status communications", "Scheduled Power Automate flow sending templated status update emails (or the Workflows Agent, if your tenant has the Frontier preview)", "Power Automate (standard connectors in most M365 plans); Workflows Agent needs the Microsoft Copilot add-on + Frontier opt-in"],
         ["Post-ECB documentation", "Microsoft Copilot add-on — generate ECB minutes summary, close-out summary", "Microsoft Copilot add-on"]
       ]
     },
@@ -10653,8 +10653,8 @@ const COPILOT_LESSONS = [
     { type: "h3", text: "Step 3 — Architect the Solution" },
     { type: "p", text: "Combine the pieces into an end-to-end architecture:" },
     { type: "ul", items: [
-      "**Autonomous ECR Triage Agent (Studio)** — Trigger: new SharePoint ECR list item OR email to ECR mailbox. Actions: (1) extract structured info from ECR; (2) classify by subsystem via grounded knowledge; (3) draft initial impact assessment using M365 Copilot's Graph grounding on related historical ECRs; (4) post to a #ecr-triage Teams channel for senior engineer review; (5) on approval, create routing tasks to subsystem leads.",
-      "**Subsystem Lead Assistant (declarative agent in M365 Copilot)** — Each subsystem lead gets a personalized M365 Copilot agent grounded in their subsystem's standards, recent ECRs, related drawings. Helps draft detailed impact analyses.",
+      "**Autonomous ECR Triage Agent (Studio)** — Trigger: new SharePoint ECR list item OR email to ECR mailbox. Actions: (1) extract structured info from ECR; (2) classify by subsystem via grounded knowledge; (3) draft initial impact assessment using the Microsoft Copilot add-on's Graph grounding on related historical ECRs; (4) post to a #ecr-triage Teams channel for senior engineer review; (5) on approval, create routing tasks to subsystem leads.",
+      "**Subsystem Lead Assistant (declarative agent in Microsoft Copilot)** — Each subsystem lead gets a personalized Microsoft Copilot agent grounded in their subsystem's standards, recent ECRs, related drawings. Helps draft detailed impact analyses.",
       "**ECB Prep Workflow** — On schedule (3 days before ECB meeting): an agent flow gathers all closed impact analyses for the upcoming ECB agenda, drafts a Word document with each ECR's summary/impact/recommendation, generates a PowerPoint deck via Copilot, posts to the ECB SharePoint site.",
       "**Status Communications** — a scheduled Power Automate flow (or the Workflows Agent, where the Frontier preview is enabled) used by the ECR coordinator to send templated status emails to originators weekly.",
       "**ECB Minutes & Closure** — During the ECB Teams meeting, Copilot meeting summarization captures decisions where your tenant offers it. If it doesn't (for example, a GCC High tenant without meeting Copilot), export the transcript and summarize it with Copilot Chat in the same tenant, or take manual minutes. A post-meeting flow distributes decisions and closes out approved ECRs in SharePoint."
@@ -11942,20 +11942,20 @@ const COPILOT_FINAL_EXAM = [
     "phase": 1,
     "question": "Single biggest functional difference between Copilot Chat (free) and Microsoft Copilot (paid add-on)?",
     "options": [
-      "M365 Copilot grounds in your tenant's emails, files, chats, meetings via Microsoft Graph; Copilot Chat grounds only in web + files explicitly uploaded",
+      "The Microsoft Copilot add-on grounds in your tenant's emails, files, chats, meetings via Microsoft Graph; Copilot Chat grounds only in web + files explicitly uploaded",
       "Enterprise has access to a different and more advanced underlying language model than the free Chat tier",
       "Copilot Chat lacks Enterprise Data Protection — only the add-on has the contractual data protection terms",
       "Only the add-on tier provides Bing web search; Copilot Chat is restricted to uploaded files alone"
     ],
     "correct": 0,
-    "explanation": "The grounding boundary is the headline difference. Both have EDP; both have web access. M365 Copilot adds Microsoft Graph grounding across the tenant."
+    "explanation": "The grounding boundary is the headline difference. Both have EDP; both have web access. The Microsoft Copilot add-on adds Microsoft Graph grounding across the tenant."
   },
   {
     "phase": 1,
     "question": "What is Copilot Studio?",
     "options": [
       "The premium subscription tier of Copilot Chat with enhanced reasoning and reduced latency",
-      "A platform for building custom agents (declarative and autonomous) deployable to Copilot Chat or M365 Copilot users",
+      "A platform for building custom agents (declarative and autonomous) deployable to Copilot Chat or Microsoft Copilot add-on users",
       "The consumer-facing Copilot product available at copilot.microsoft.com for personal accounts",
       "The mobile app version of Microsoft 365 Copilot for iOS and Android tablets and phones"
     ],
@@ -12368,7 +12368,7 @@ const COPILOT_FINAL_EXAM = [
       "Metered via Copilot Credits, consumed when unlicensed Chat users run agents that reach tenant data"
     ],
     "correct": 3,
-    "explanation": "Users without an M365 Copilot license consume Copilot Credits when using tenant-data agents. Licensed users' use inside M365 Copilot is generally covered. Declarative web-only agents are free. Check current billing rules."
+    "explanation": "Users without a Microsoft Copilot add-on license consume Copilot Credits when using tenant-data agents. Licensed users' use inside Microsoft Copilot is generally covered. Declarative web-only agents are free. Check current billing rules."
   },
   {
     "phase": 3,
@@ -12408,7 +12408,7 @@ const COPILOT_FINAL_EXAM = [
   },
   {
     "phase": 3,
-    "question": "M365 Copilot Workflows Agent (Frontier preview) is best for what?",
+    "question": "Microsoft Copilot Workflows Agent (Frontier preview) is best for what?",
     "options": [
       "Complex enterprise integration with SAP, Salesforce, and custom on-premises systems",
       "Database management and SQL query generation for engineering data warehouses",
@@ -12416,7 +12416,7 @@ const COPILOT_FINAL_EXAM = [
       "Simple user-built automations described conversationally — schedule-triggered email summaries, calendar digests, basic templated workflows"
     ],
     "correct": 3,
-    "explanation": "The Workflows Agent (a Frontier-program preview in Microsoft 365 Copilot; check current availability) builds simple Power Automate flows from natural-language descriptions. Complex flows still require Power Automate or Studio."
+    "explanation": "The Workflows Agent (a Frontier-program preview in Microsoft Copilot; check current availability) builds simple Power Automate flows from natural-language descriptions. Complex flows still require Power Automate or Studio."
   },
   {
     "phase": 3,
@@ -13249,7 +13249,7 @@ function CourseApp() {
   const storageKey = currentTrack === "mba" ? "mba-course-progress" : currentTrack === "am" ? "am-course-progress" : currentTrack === "motor" ? "motor-course-progress" : currentTrack === "embed" ? "embed-course-progress" : currentTrack === "agentic" ? "agentic-course-progress" : currentTrack === "copilot" ? "copilot-course-progress" : "ai-course-progress";
   const courseTitle = currentTrack === "mba" ? "MBA Professional Certificate" : currentTrack === "am" ? "Additive Manufacturing Certificate" : currentTrack === "motor" ? "Electric Motors for Engineers" : currentTrack === "embed" ? "Embedded Platforms" : currentTrack === "agentic" ? "Agentic AI for Aerospace" : currentTrack === "copilot" ? "Microsoft 365 Copilot for Aerospace" : "AI Mastery for Aerospace";
   const certificateTitle = currentTrack === "mba" ? "MBA Professional Certificate" : currentTrack === "am" ? "Additive Manufacturing Certificate" : currentTrack === "motor" ? "Electric Motors for Engineers" : currentTrack === "embed" ? "Embedded Platforms Certificate" : currentTrack === "agentic" ? "Agentic AI Certificate" : currentTrack === "copilot" ? "Microsoft 365 Copilot for Aerospace" : "AI for Engineering Certificate";
-  const certificateSubtitle = currentTrack === "mba" ? "Aerospace Business Track" : currentTrack === "am" ? "Aerospace Applications Track" : currentTrack === "motor" ? "Aerospace & Precision Applications Track" : currentTrack === "embed" ? "From Hobby to Industrial Reliability Track" : currentTrack === "agentic" ? "Workflows, n8n, OpenClaw & Enterprise Agents Track" : currentTrack === "copilot" ? "Copilot Chat, M365 Copilot, and Agentic Workflows for Engineering & Manufacturing Track" : "Aerospace Manufacturing Track";
+  const certificateSubtitle = currentTrack === "mba" ? "Aerospace Business Track" : currentTrack === "am" ? "Aerospace Applications Track" : currentTrack === "motor" ? "Aerospace & Precision Applications Track" : currentTrack === "embed" ? "From Hobby to Industrial Reliability Track" : currentTrack === "agentic" ? "Workflows, n8n, OpenClaw & Enterprise Agents Track" : currentTrack === "copilot" ? "Copilot Chat, Microsoft Copilot (add-on), and Agentic Workflows for Engineering & Manufacturing Track" : "Aerospace Manufacturing Track";
 
   // Auto-detect display mode based on viewport width and pointer type.
   // Desktop with mouse + wide screen = comfortable (larger type, more padding).
@@ -13663,7 +13663,7 @@ function CourseApp() {
                     {currentTrack === "mba" ? "MBA Professional Certificate" : currentTrack === "am" ? "Additive Manufacturing Certificate" : currentTrack === "motor" ? "Electric Motors for Engineers" : currentTrack === "embed" ? "Embedded Platforms Certificate" : currentTrack === "agentic" ? "Agentic AI Certificate" : currentTrack === "copilot" ? "Microsoft 365 Copilot for Aerospace" : "AI for Engineering Certificate"}
                   </div>
                   <div style={{ fontSize: 11, fontWeight: 400, fontStyle: "italic", lineHeight: 1.3, color: "rgba(255,255,255,0.55)", marginTop: 2 }}>
-                    {currentTrack === "mba" ? "Aerospace Business Track" : currentTrack === "am" ? "Aerospace Applications Track" : currentTrack === "motor" ? "Aerospace & Precision Applications Track" : currentTrack === "embed" ? "From Hobby to Industrial Reliability Track" : currentTrack === "agentic" ? "Workflows, n8n, OpenClaw & Enterprise Agents Track" : currentTrack === "copilot" ? "Copilot Chat, M365 Copilot & Agentic Workflows Track" : "Aerospace Manufacturing Track"}
+                    {currentTrack === "mba" ? "Aerospace Business Track" : currentTrack === "am" ? "Aerospace Applications Track" : currentTrack === "motor" ? "Aerospace & Precision Applications Track" : currentTrack === "embed" ? "From Hobby to Industrial Reliability Track" : currentTrack === "agentic" ? "Workflows, n8n, OpenClaw & Enterprise Agents Track" : currentTrack === "copilot" ? "Copilot Chat, Microsoft Copilot (add-on) & Agentic Workflows Track" : "Aerospace Manufacturing Track"}
                   </div>
                 </div>
                 <div style={{ flexShrink: 0 }}>
