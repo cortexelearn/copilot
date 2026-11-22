@@ -9577,13 +9577,13 @@ const COPILOT_LESSONS = [
   phase: "Phase 2", phaseColor: "#1c4a7a",
   title: "Copilot in Outlook & Teams",
   subtitle: "Meeting summaries, action items, thread catch-up, draft responses — and where to be careful.",
-  time: "40 min", type: "Productivity",
+  time: "30 min", type: "Productivity",
   video: { id: "RY1NRd-aoyI", title: "How to Use Microsoft Copilot in Outlook & Teams" },
   content: [
     { type: "p", text: "Outlook and Teams are where most engineers spend most of their day. Copilot's integration into these apps is the highest-frequency productivity win — small time savings on dozens of daily interactions add up to real impact. This lesson covers the use cases that actually save time, plus the ones that look exciting but create more work than they save." },
 
     { type: "h3", text: "Outlook with Copilot" },
-    { type: "p", text: "Eligible work/school users get Copilot Chat inside Outlook even without the add-on: it can answer questions about your inbox, calendar, and meetings, such as summarizing the thread you are reading. M365 Copilot Enterprise (the add-on) widens what Copilot can reason over to your Teams chats, files, and other work data via Microsoft Graph, and adds the deeper in-app features. The list below shows the main Enterprise features; which items a Chat-only user sees depends on your organization's Copilot licenses and the settings your IT admins have turned on. Copilot also needs your mailbox in Exchange Online: if it is still on an on-premises Exchange server, Copilot can't use your email or calendar. Key features:" },
+    { type: "p", text: "Eligible work/school users get Copilot Chat inside Outlook even without the add-on: it can answer questions about your inbox, calendar, and meetings, such as summarizing the thread you are reading. Microsoft Copilot (the paid add-on license, formerly called Microsoft 365 Copilot) widens what Copilot can reason over to your Teams chats, files, and other work data via Microsoft Graph, and adds the deeper in-app features. The list below shows the main add-on features; which items a Chat-only user sees depends on your organization's Copilot licenses and the settings your IT admins have turned on. Copilot also needs your mailbox in Exchange Online: if it is still on an on-premises Exchange server, Copilot can't use your email or calendar. Key features:" },
     { type: "ul", items: [
       "**Summarize a long email thread** — 'summarize this thread' on a 30-message back-and-forth gives you the current state in two paragraphs. Excellent for jumping into threads mid-discussion.",
       "**Draft a reply** — give Copilot a one-line intent ('decline politely, suggest we revisit next quarter') and it generates a draft using the thread context.",
@@ -9593,7 +9593,7 @@ const COPILOT_LESSONS = [
     ]},
 
     { type: "h3", text: "Teams with Copilot" },
-    { type: "p", text: "Teams Copilot has two flavors: Copilot in Teams chats/channels, and Copilot in Teams meetings (the killer feature for engineering). Both need the paid Copilot add-on license, and your admin must have them turned on. (Separately, Teams Premium's intelligent recap can produce AI meeting notes and suggested tasks without a Copilot license.)" },
+    { type: "p", text: "Teams Copilot has two flavors: Copilot in Teams chats/channels, and Copilot in Teams meetings (the killer feature for engineering). Both need the paid Copilot add-on license, and your admin must have them turned on. (Separately, Teams Premium's intelligent recap can produce AI meeting notes and suggested tasks without a Copilot license.) Users without the add-on may still see the Copilot Chat app in Teams; it answers from public web data and content they explicitly provide (an uploaded file or the item they have open), and it can't search their wider Teams chats and meetings through Microsoft Graph." },
     { type: "ul", items: [
       "**Meeting recap and action items** — after a recorded/transcribed meeting, Copilot generates: key decisions, action items with owners, open questions, and a topic-level summary. Manually extracting these from an hour of design review notes typically takes 15-30 minutes; Copilot drafts the summary in seconds, though you should still budget a few minutes to verify owners and caveats.",
       "**Catch up on a meeting you missed** — 'what did I miss?' on a transcribed meeting. Includes who said what about which topics.",
@@ -9624,19 +9624,19 @@ const COPILOT_LESSONS = [
     ]},
 
     { type: "callout", style: "key",
-      text: "**Copilot Chat (free, meaning no extra cost on top of an eligible Microsoft 365 work/school subscription) gives you:** Copilot Chat inside Outlook that can answer questions about your inbox, calendar, and meetings (including summarizing an email thread), plus chat-window summarization of any email or meeting content you paste in. **M365 Copilot Enterprise additionally unlocks:** reasoning over your wider work data (Teams chats, files, meeting transcripts) via Microsoft Graph, Copilot inside Teams meetings, meeting summaries from transcripts, and the live meeting Q&A. For many engineers, these become the most-used Copilot features once Enterprise is licensed." },
+      text: "**Copilot Chat (free, meaning no extra cost on top of an eligible Microsoft 365 work/school subscription) gives you:** Copilot Chat inside Outlook that can answer questions about your inbox, calendar, and meetings (including summarizing an email thread), plus chat-window summarization of any email or meeting content you paste in. **The Microsoft Copilot add-on license additionally unlocks:** reasoning over your wider work data (Teams chats, files, meeting transcripts) via Microsoft Graph, Copilot inside Teams meetings, meeting summaries from transcripts, and the live meeting Q&A. For many engineers, these become the most-used Copilot features once the add-on is licensed." },
   ],
   quizzes: [
     { question: "An engineer with Copilot Chat (free) wants to summarize a long Outlook email thread. Can they do it?",
       options: [
         "No — Copilot Chat has no presence in Outlook at all; copying the thread into a separate chat window is the only route",
         "No — email summarization is blocked for all users regardless of license to prevent data exposure",
-        "Yes — if they are an eligible work/school user, Copilot Chat in Outlook can summarize the thread without the add-on; Enterprise is what extends Copilot to their wider chats, files, and Graph work data",
+        "Yes — if they are an eligible work/school user, Copilot Chat in Outlook can summarize the thread without the add-on; the paid Microsoft Copilot add-on is what extends Copilot to their wider chats, files, and Graph work data",
         "Yes, after enabling the optional 'Outlook bridge' feature in the Copilot Chat admin settings"
       ],
       correct: 2,
-      explanation: "Eligible Microsoft 365 work/school users get Copilot Chat in Outlook without the Microsoft 365 Copilot add-on, and it can answer questions about their inbox, calendar, and meetings, including summarizing a thread. The add-on (M365 Copilot Enterprise) is what lets Copilot reason over a much wider set of work data, such as Teams chats and files, via Microsoft Graph. Pasting text into a separate chat still works but is not the only option, and there is no 'Outlook bridge' setting." },
-    { question: "What's the most common failure mode of relying on Copilot meeting summaries?",
+      explanation: "Eligible Microsoft 365 work/school users get Copilot Chat in Outlook without the Microsoft Copilot add-on, and it can answer questions about their inbox, calendar, and meetings, including summarizing a thread. The add-on (Microsoft Copilot, formerly called Microsoft 365 Copilot) is what lets Copilot reason over a much wider set of work data, such as Teams chats and files, via Microsoft Graph. Pasting text into a separate chat still works but is not the only option, and there is no 'Outlook bridge' setting." },
+    { question: "What's the most important failure mode to guard against when relying on Copilot meeting summaries?",
       options: [
         "Summaries are excessively brief — typically reducing a 60-minute meeting to under 50 words",
         "Summaries are restricted to meetings shorter than 30 minutes due to processing limits",
@@ -9654,7 +9654,7 @@ const COPILOT_LESSONS = [
         "Use Copilot but manually scrub the summary afterward to remove any controlled technical specifics"
       ],
       correct: 1,
-      explanation: "ITAR-controlled technical data requires GCC High (Microsoft only commits to ITAR contract language in GCC High). In commercial M365, you'd be violating ITAR by routing the technical data through Copilot's commercial infrastructure. Phase 4 covers this in depth, but the rule applies here too. Also check that meeting Copilot is actually offered in that tenant: some Teams Copilot features reach GCC High later than commercial. If it isn't offered, take manual minutes or summarize an exported transcript with Copilot Chat in the same tenant."
+      explanation: "ITAR-controlled technical data belongs in an environment your export-control office has authorized, such as GCC High. There is no ITAR certification; Microsoft says its in-scope services are designed to be capable of supporting a customer's ITAR obligations. Routing that data through Copilot in a commercial Microsoft 365 tenant is a serious export-control risk that your export-control office must rule on. Phase 4 covers this in depth, but the rule applies here too. Also check that meeting Copilot is actually offered in that tenant: Microsoft's documentation (checked November 2026) says Copilot in Teams is not currently available in GCC High. If it isn't offered, take manual minutes; summarize an exported transcript with Copilot only if your export-control office approves and you are licensed for Copilot in that tenant."
     }
   ]
 },
